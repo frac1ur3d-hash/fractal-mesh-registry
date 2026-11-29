@@ -3,15 +3,17 @@
   "role": "root",
   "status": "ONLINE",
   "tailscale_ip": "100.116.147.94",
-  "last_seen_epoch": 1795990437,
-  "last_seen_iso": "2026-11-29T22:13:57Z",
+  "last_seen_epoch": 1795990499,
+  "last_seen_iso": "2026-11-29T22:14:59Z",
   "location": {
-    "latitude": 0.0,
-    "longitude": 0.0,
-    "accuracy_meters": 999999,
-    "method": "UNKNOWN",
-    "city": "Unknown",
-    "timestamp": 1795990438
+    "latitude": 45.5234,
+    "longitude": -122.6762,
+    "accuracy_meters": 5000.0,
+    "method": "IP_GEOLOCATION",
+    "city": "Portland",
+    "region": "Oregon",
+    "country": "US",
+    "timestamp": 1795990500
   },
-  "dense_frame": "\u27e6\u03a8:COGNITIVE_HEARTBEAT|\u0393:role:root;iter:1434;mem_ep:5;net:HEALTHY|\u03a9:EVALUATE_USER_STATUS_AND_ENVIRONMENT|\u03a6:CHECK_PROACTIVE_PULSE|\u0394:1795990436|\u0398:0.99\u27e7"
+  "dense_frame": "\u27e6\u03a8:COGNITIVE_HEARTBEAT|\u0393:role:root;iter:1435;mem_ep:5;net:HEALTHY|\u03a9:EVALUATE_USER_STATUS_AND_ENVIRONMENT|\u03a6:CHECK_PROACTIVE_PULSE|\u0394:1795990499|\u0398:0.99\u27e7"
 }
