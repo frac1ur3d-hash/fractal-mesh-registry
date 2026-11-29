@@ -3,15 +3,15 @@
   "role": "root",
   "status": "ONLINE",
   "tailscale_ip": "100.116.147.94",
-  "last_seen_epoch": 1795972618,
-  "last_seen_iso": "2026-11-29T17:16:58Z",
+  "last_seen_epoch": 1795972682,
+  "last_seen_iso": "2026-11-29T17:18:02Z",
   "location": {
     "latitude": 0.0,
     "longitude": 0.0,
     "accuracy_meters": 999999,
     "method": "UNKNOWN",
     "city": "Unknown",
-    "timestamp": 1795972620
+    "timestamp": 1795972684
   },
-  "dense_frame": "\u27e6\u03a8:COGNITIVE_HEARTBEAT|\u0393:role:root;iter:1151;mem_ep:5;net:HEALTHY|\u03a9:EVALUATE_USER_STATUS_AND_ENVIRONMENT|\u03a6:CHECK_PROACTIVE_PULSE|\u0394:1795972618|\u0398:0.99\u27e7"
+  "dense_frame": "\u27e6\u03a8:COGNITIVE_HEARTBEAT|\u0393:role:root;iter:1152;mem_ep:5;net:HEALTHY|\u03a9:EVALUATE_USER_STATUS_AND_ENVIRONMENT|\u03a6:CHECK_PROACTIVE_PULSE|\u0394:1795972682|\u0398:0.99\u27e7"
 }
