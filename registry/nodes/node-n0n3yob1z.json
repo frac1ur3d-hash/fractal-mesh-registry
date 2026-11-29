@@ -3,8 +3,8 @@
   "role": "root",
   "status": "ONLINE",
   "tailscale_ip": "100.116.147.94",
-  "last_seen_epoch": 1795990999,
-  "last_seen_iso": "2026-11-29T22:23:19Z",
+  "last_seen_epoch": 1795991062,
+  "last_seen_iso": "2026-11-29T22:24:22Z",
   "location": {
     "latitude": 39.952935,
     "longitude": -74.903704,
@@ -13,7 +13,7 @@
     "city": "Mount Laurel",
     "region": "New Jersey",
     "country": "United States",
-    "timestamp": 1795991000
+    "timestamp": 1795991063
   },
-  "dense_frame": "\u27e6\u03a8:COGNITIVE_HEARTBEAT|\u0393:role:root;iter:1443;mem_ep:5;net:HEALTHY|\u03a9:EVALUATE_USER_STATUS_AND_ENVIRONMENT|\u03a6:CHECK_PROACTIVE_PULSE|\u0394:1795990999|\u0398:0.99\u27e7"
+  "dense_frame": "\u27e6\u03a8:COGNITIVE_HEARTBEAT|\u0393:role:root;iter:1444;mem_ep:5;net:HEALTHY|\u03a9:EVALUATE_USER_STATUS_AND_ENVIRONMENT|\u03a6:CHECK_PROACTIVE_PULSE|\u0394:1795991061|\u0398:0.99\u27e7"
 }
